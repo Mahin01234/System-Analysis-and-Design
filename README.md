@@ -7,7 +7,7 @@ A system analysis and design project focused on exploring smart solutions to imp
 
 ## 📌 Project Overview
 
-The **Smart Traffic Management System** is an academic project developed as part of the System Analysis and Design course.
+The **Smart Traffic Management System** is an academic group project developed as part of the System Analysis and Design course.
 
 The project explores how modern technology and systematic planning can help address common traffic management challenges. It focuses on analyzing existing problems, identifying system requirements, and proposing a smarter approach to managing traffic flow.
 
@@ -53,15 +53,15 @@ This project demonstrates the importance of applying system analysis and design 
 | Category | Details |
 |---|---|
 | Course | System Analysis and Design |
-| Project Type | Academic Final Project |
 | Project Title | Smart Traffic Management System |
+| Project Type | Group Project |
 | Purpose | Educational and Academic |
 
-## 👤 Author
+## 👥 Project Contributors
 
-- **Name:** [Your Name]
-- **Institution:** [Your University/College Name]
-- **Course Instructor:** [Instructor's Name]
+**Project Type:** Group Project
+
+**Course Instructor:** Zulfiker Mahmud, PhD
 
 ## 📖 Project Purpose
 
@@ -73,7 +73,7 @@ This project is an academic exercise submitted for **educational purposes only**
 
 ## 🤝 Acknowledgement
 
-Thanks to our course instructor for the guidance and support throughout this project.
+We would like to express our sincere gratitude to our course instructor, **Zulfiker Mahmud, PhD**, for his valuable guidance and support throughout this project.
 
 ---
 
